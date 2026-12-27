@@ -1093,7 +1093,7 @@ local function startAutofarm()
         local container = coinBags:FindFirstChild("Container")
         if not container then return 0 end
         
-        local coinContainer = container:FindFirstChild("Candy") -- Beachball, Candy, Coin, Egg, SnowToken
+        local coinContainer = container:FindFirstChild("SnowToken") -- Beachball, Candy, Coin, Egg, SnowToken
         if not coinContainer then return 0 end
         
         local currencyFrame = coinContainer:FindFirstChild("CurrencyFrame")
